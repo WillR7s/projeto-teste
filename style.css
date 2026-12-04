@@ -1,0 +1,159 @@
+body{
+    background-image:      linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.40)),url(imagens/imagem\ de\ fundo.jpg);
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  background-attachment: fixed;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Montserrat", sans-serif;
+}
+
+.login-container
+{
+    display:flex;
+    flex-direction: column;
+     color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+    
+    width: 500px;
+    height: 500px;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 30px;
+     background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+animation: entrarPelaDireita 900ms ease-out both;
+}
+
+label{
+    font-size:20px;
+    font-weight:bolder;
+}
+.formulario{
+display:flex;
+flex-direction: column;
+justify-content: space-around;
+height:150px;
+margin-bottom:30px;
+gap:20px;
+
+}
+.user,.pass{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(20, 25, 35, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+ width:250px;
+  height: 50px;
+  border-radius: 10px;
+   font-size: 20px;
+   padding-left: 10px;
+
+   gap: 20px;
+}
+.user:focus-within,
+.pass:focus-within {
+  border-color: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12);
+}
+.form1{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;}
+.formulario input{
+    border: none;
+  outline: none;
+  box-shadow: none;
+  appearance: none;
+  background-color: transparent;
+   caret-color: white;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+ font-size: 17px;
+ font-weight: bold;
+  width: 100%;
+  margin-left: 10px;
+  
+ 
+}
+
+
+.formulario i{
+margin-left: 10px;
+}
+
+input::placeholder
+{
+    font-size:17px;
+    font-weight: bold;
+      color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);    
+
+
+}
+
+input:focus::placeholder {
+  color:rgba(255, 255, 255, 0.4);
+    
+}
+
+.btn{
+    width:120px;
+    height: 40px;
+    border-radius: 10px;
+    border:none;
+    font-size: 15px;
+    font-weight: bold;
+     background: rgba(25, 30, 40, 0.75);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+    margin-bottom: 40px;
+    margin-top: 10px;
+}
+
+.btn:hover
+{
+     background: rgba(25, 30, 40, 0.95);
+}
+
+.lembrar{
+    display: flex;
+  justify-content: space-between;
+  gap:10px;
+  margin-top: 10px;
+}
+.lembrar label {
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+@keyframes piscar {
+  100% { opacity: 0; }
+}
+
+
+
+@keyframes entrarPelaDireita {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
